@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruto Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>William Ruto Survey Form</h1>
+        <p>Your opinion matters. Share your views below.</p>
+
+        <form>
+            <!-- Name -->
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <!-- Age -->
+            <label for="age">Age</label>
+            <input type="number" id="age" min="18" max="100">
+
+            <!-- Dropdown -->
+            <label for="role">How would you describe your interest in politics?</label>
+            <select id="role">
+                <option value="">Select an option</option>
+                <option value="very">Very Interested</option>
+                <option value="moderate">Moderately Interested</option>
+                <option value="low">Not Very Interested</option>
+            </select>
+
+            <!-- Radio -->
+            <p>Do you approve of current leadership?</p>
+            <label><input type="radio" name="approval" value="yes"> Yes</label>
+            <label><input type="radio" name="approval" value="no"> No</label>
+            <label><input type="radio" name="approval" value="neutral"> Neutral</label>
+
+            <!-- Checkbox -->
+            <p>Which areas should be prioritized? (Select all that apply)</p>
+            <label><input type="checkbox" value="economy"> Economy</label>
+            <label><input type="checkbox" value="education"> Education</label>
+            <label><input type="checkbox" value="health"> Healthcare</label>
+            <label><input type="checkbox" value="infrastructure"> Infrastructure</label>
+
+            <!-- Textarea -->
+            <label for="comments">Additional Comments</label>
+            <textarea id="comments" rows="4" placeholder="Share your thoughts..."></textarea>
+
+            <!-- Submit -->
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>
